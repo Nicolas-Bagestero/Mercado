@@ -1,0 +1,280 @@
+.Container-{
+    min-height: 81vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.body{
+    background-color: none;
+
+        margin:0%;
+    background-image: url(../images/image7.avif);
+    background-size: 20%;
+    background-repeat: repeat;
+
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar{
+  
+    justify-content: center !important;
+
+  
+}
+
+
+.flexLogin{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+}
+
+.Login{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    margin: 1.8%;
+}
+
+.Container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 45vh;
+    width: 40.5%;
+    background-color: white;
+    border-radius: 0.9vh;
+    border: 0.9px rgb(204, 204, 204) solid;
+    padding: 2.7%;
+    font-size: 0.9vw;
+}
+
+.Container form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 72%;
+}
+
+.Container .insert{
+    height: 72%;
+    width: 100%;
+    border: none;
+}
+
+.Container0{
+    background-color: rgb(255, 255, 255);
+    height: 80vh;
+    width: 40.5%;
+    margin: 1.8%;
+    padding: 2.7%;
+
+    display: flex;
+    justify-content: space-between;
+
+    flex-direction: column;
+
+    margin-right: 0%;
+    padding-right: 4.5%;
+}
+
+.Container0 h2{
+
+    padding-bottom: 4.5%;
+    border-bottom: 1px rgb(204, 204, 204)solid;
+    margin-bottom: 9%;
+}
+
+.Container0 h3{
+    margin: 0%;
+    border-bottom: 2.7px rgb(189, 2, 2) solid;
+    min-width: 54%;
+    text-align: center;
+    padding: 4.5%;
+}
+
+.Container0 img{
+    height: 22.5vh;
+    margin-bottom: 9%;
+}
+
+.Container0 p{
+    text-align: center;
+    color: #666;
+    font-size: 0.99vw;
+    line-height: 1.35;
+    margin-top: 4.5%;
+}
+
+.voltarLoja a {
+    justify-self: left;
+    font-weight: 0;
+    font-style: italic;
+    font-size: 2.5vh;
+    color: #0000FF;
+}
+
+.insert0{
+    padding: 1.8%;
+    border: 0.9px rgb(204, 204, 204) solid;
+    border-radius: 0.9vh;
+    margin: 2.7% 0%;
+    height: 4.5vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    opacity: 70%;
+}
+
+.insert0 img{
+    height: 3.6vh;
+    margin-right:0.45vw;
+}
+
+
+.Container .botao{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 3.6%;
+    width: 100%;
+    height: 6.3vh;
+}
+
+.botao input{
+    border: none;
+    width:100%;
+    height: 100%;
+    background-color: #0086FF;
+    color: white;
+    font-weight: bolder;
+    border-radius: 0.3rem;
+    font-size: 2.7vh;
+    margin: 0.9%;
+    transition: opacity 0.09s;
+}
+
+.botao input:hover{
+    cursor: pointer;
+    opacity: 60%;
+}
+
+
+.redes{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    width: 100%;
+}
+
+.insert3{
+    padding: 1.8%;
+    border: 0.9px rgb(204, 204, 204) solid;
+    border-radius: 0.9vh;
+    margin: 1.8%;
+    height: 4.5vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+    transition: opacity 0.09s;
+}
+
+.insert3 a{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    text-decoration:none;
+    font-style: none;
+    color: black;
+    margin: 0%;
+}
+
+.insert3 img{
+    height: 4.5vh;
+    margin-right:0.45vw;
+}
+
+.insert3:hover{
+    cursor: pointer;
+    opacity:60%;
+}
+
+.ou{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    color: rgb(204, 204, 204);
+    font-size: 1.8vh;
+    margin: 2.7% 0;
+}
+
+.linha{
+    background-color: rgb(204, 204, 204);
+    width: 40.5%;
+    height: 0.9px;
+}
+
+.Container h3{
+    text-align: center;
+    font-weight: normal;
+    margin-top: 4.5%;
+}
+
+.Container h3 a{
+    text-decoration:none;
+    font-style: none;
+    color: #0086FF;
+}
+
+.Login h4{
+    text-align: center;
+    font-weight: normal;
+    font-size: 2.7vh;
+    margin: 0.9%;
+    color: rgb(155, 155, 155);
+}
+
+.Login h4 a{
+    color:#0086FF;
+    text-decoration:none;
+    font-style: none;
+}
+
+
+.insert {
+    transition: all 0.27s ease;
+}
+
+.insert::placeholder {
+    font-size: 10.8px;
+    color: #999;
+}
+
+.flex{
+      display: flex;
+    flex-direction: row;
+    justify-content: left;
+}
+
+.insert0.campo-excedido {
+    border-color: #ff4444 !important;
+    background-color: #fff8f8;
+    box-shadow: 0 0 4.5px rgba(255, 68, 68, 0.27);
+}
+
+.insert0.campo-atencao {
+    border-color: #ff8800 !important;
+    background-color: #fffbf0;
+    box-shadow: 0 0 4.5px rgba(255, 136, 0, 0.27);
+}

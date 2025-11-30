@@ -1,0 +1,344 @@
+.containerListaFabricante{
+    background-color: white;
+    border: black 1px solid;
+    box-shadow: #333 10px 15px;
+    padding: 1.6%;
+    margin: 2.4% 1.2%;
+}
+
+.listaFabricante{
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+}
+
+.listaFabricante td,th{
+    border: 1px black solid;
+    text-align: left;
+    padding: 6.4px;
+    font-size: 0.8rem;
+}
+
+.listaFabricante th{
+    background-color: #0086FF;
+    color: white;
+    font-size: 0.8rem;
+}
+
+.listaFabricante tr:nth-child(even) {
+    background-color: #e8e7e7;
+}
+
+.containerHeaderListaFabricante{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.4rem;
+}
+
+.containerHeaderListaFabricante h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.listaFabricanteBotao{
+    display: flex;
+    justify-content:right;
+}
+
+.listaFabricanteBotao button{
+    padding: 0.48rem 0.8rem;
+    font-size: 0.8rem;
+    background-color: #0086FF;
+    color: white;
+    border: none;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-content: center;
+    display: flex;
+    gap: 0.16rem;
+    align-items: center;
+}
+
+.listaFabricanteBotao button.drop{
+    background-color: #FF3333;
+}
+
+.listaFabricanteBotao button.drop:hover{
+    background-color: #cc0000;
+}
+
+.listaFabricanteBotao button:hover{
+    background-color: #005bb5;
+}
+
+.listaFabricanteBotao button img{
+    width: 0.96rem;
+    height: 0.96rem;
+    margin-bottom: 0.16rem;
+    filter: invert(1);
+}
+
+.containerCrudButtonFabricante{
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 0.4rem;
+}
+
+.formCrudButtonFabricante .listaFabricanteBotao button{
+    padding: 0.36rem 0.64rem;
+    font-size: 0.68rem;
+}
+
+/* Estilos para os formulários */
+.formCrudBlurFabricante{
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    z-index: 9;
+    padding: 4vh 0.8rem;
+    background: #0009;
+    overflow-y: auto;
+}
+
+.ContainerFabricante{
+    position: fixed;
+    top: 5%;
+    z-index: 10;
+    min-height: 90vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ContainerFabricante .CadastroFabricante {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+    height: 100%;
+    margin: 2%;
+}
+
+.ContainerFabricante .ContainerFormFabricante {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 40vh;
+    width: 50%;
+    background-color: white;
+    border-radius: 1vh;
+    border: 1px rgb(204, 204, 204) solid;
+    padding: 3%;
+    font-size: 1vw;
+}
+
+.ContainerFabricante .ContainerFormFabricante form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+}
+
+.ContainerFabricante .insertFabricante {
+    height: 80%;
+    width: 100%;
+    border: none;
+}
+
+.ContainerFabricante .insert0Fabricante {
+    padding: 2%;
+    border: 1px rgb(204, 204, 204) solid;
+    border-radius: 1vh;
+    margin: 3% 0%;
+    height: 5vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    opacity: 70%;
+}
+
+.ContainerFabricante .insert0Fabricante img {
+    height: 4vh;
+    margin-right: 0.5vw;
+}
+
+.ContainerFabricante .botaoFabricante {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 4%;
+    width: 100%;
+    height: 7vh;
+}
+
+.ContainerFabricante .botaoFabricante input {
+    border: none;
+    width: 40%;
+    height: 100%;
+    background-color: #0086FF;
+    color: white;
+    border-radius: 0.3rem;
+    font-size: 3vh;
+    transition: opacity 0.1s;
+}
+
+.ContainerFabricante .botaoFabricante button {
+    border: none;
+    width: 40%;
+    height: 100%;
+    background-color: #0086FF;
+    color: white;
+    border-radius: 0.3rem;
+    font-size: 3vh;
+    transition: all 0.3s ease;
+}
+
+.ContainerFabricante .botaoFabricante input:hover {
+    cursor: pointer;
+    opacity: 60%;
+}
+
+.ContainerFabricante .botaoFabricante button:hover {
+    cursor: pointer;
+    opacity: 60%;
+}
+
+.botaoExclusaoFabricante {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    margin-top: 2rem;
+}
+
+.botaoExclusaoFabricante button,
+.botaoExclusaoFabricante input[type="submit"] {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    flex: 1;
+}
+
+.botaoExclusaoFabricante button {
+    background-color: #6c757d;
+    color: white;
+}
+
+.botaoExclusaoFabricante button:hover {
+    opacity: 60%;
+}
+
+.botaoExclusaoFabricante input[type="submit"] {
+    background-color: #dc3545;
+    color: white;
+}
+
+.botaoExclusaoFabricante input[type="submit"]:hover {
+    opacity: 60%;
+}
+
+.mensagem-confirmacao-fabricante {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.mensagem-confirmacao-fabricante p {
+    margin: 0.5rem 0;
+    line-height: 1.4;
+}
+
+.mensagem-confirmacao-fabricante p:first-child {
+    font-size: 1.1rem;
+    color: #333;
+    font-weight: 500;
+}
+
+.mensagem-confirmacao-fabricante p:last-child {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.ContainerFabricante .ContainerFormFabricante label {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+    display: block;
+}
+
+.containerHeaderListaFabricante .listaFabricanteBotao form {
+    margin-bottom: 0% !important;
+}
+
+.containerHeaderListaFabricante .listaFabricanteBotao button {
+    align-items: center;
+}
+
+.containerHeaderListaFabricante .listaFabricanteBotao button span{
+    margin-top: 1.5px;
+}
+
+.containerHeaderListaFabricante .listaFabricanteBotao button img {
+    margin: 1px;
+    margin-right: 3px;
+}
+
+.containerCrudButtonFabricante form{
+    margin-bottom: 0% !important;
+}
+
+
+/**/
+
+.headerLinks{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.8rem;
+ 
+    background-color: rgb(250, 250, 250);
+    padding: 0.5rem 0.8rem;
+}
+
+.headerLinks img{
+    width: 1.2rem;
+    height: 1.2rem;
+}
+
+.headerLinks p{
+    width: 100%;
+    margin: 0%;
+    font-weight: bolder;
+    font-style: italic;
+    font-size: 1.0rem;
+    color: #000000;
+        border-bottom: 1px double #e2e8f0;
+           padding: 0.4rem 0.1rem;
+}
+
+.headerLinks a{
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.headerLinks a:hover{
+    cursor: pointer;
+    opacity: 50%;
+}

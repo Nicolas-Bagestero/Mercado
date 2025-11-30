@@ -1,0 +1,77 @@
+.containerData{
+    min-height: 90vh;
+}
+
+.Container1{
+
+    min-width: 300px;
+
+    background-color: white;
+    border: black 2px solid;
+    box-shadow: #333 10px 15px ;
+
+    padding: 2% ;
+    margin: 1.5%;
+
+}
+
+.Container1 ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+        list-style-type:none;
+        border: 2px black solid;
+    
+
+}
+
+.container1 li{
+        border-left: 2px black solid;
+        padding: 0% 5%;
+
+            font-weight:normal ;
+    text-decoration:none;
+    
+}
+
+.list-group{
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 2%;
+    margin: 2%;
+}
+
+.active{
+    width: 20%;
+ 
+}
+
+.id{
+    width: 5%;
+
+}
+
+.terceiro{
+    width: 15%;
+}
+
+.quarto{
+    width: 15%;
+}
+
+.quinto{
+    width: 15%;
+}
+
+.containerData h2{
+    padding-bottom: 1%;
+    border-bottom: black 2px solid;;
+}
+
+.containerData h3{
+    margin: 0%;
+    margin-bottom: 5%;
+}

@@ -1,0 +1,174 @@
+
+
+.footer{
+   
+    
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+ 
+
+}
+
+.Up{
+    display: flex;
+    flex-direction: row;
+
+  
+
+
+    width: 100%;
+
+
+    background-color: rgb(245, 245, 245);
+
+  
+}
+
+.sessao{
+    margin: 23px 32px;
+}
+
+.caixa{
+                background-color: rgb(238, 238, 238);
+     padding: 3px 0%;
+
+    width: 100%;
+
+
+    
+
+
+
+}
+
+.retangulo{
+    
+     width:100%;
+
+}
+
+.flex{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.Up .flex{
+    align-items: center;
+}
+
+
+.Up .flex img{
+    height: 50px;
+    margin-right: 20px;
+        transition: opacity 0.1s;
+}
+
+
+.footer h2{
+    margin: 23px 32px;
+    width: 65%;
+    font-size: 100%;
+}
+
+.footer h3{
+    font-size: 100%;
+     
+}
+
+.footer h4{
+    font-size: 90%;
+    transition: opacity 0.1s;
+
+}
+
+.footer h4 a{
+    text-decoration:none;
+    font-style: none;
+    color: gray;
+    font-weight: lighter;
+
+}
+
+
+.footer .Up .whatsapp h4 {
+
+       font-size: 120%;
+}
+
+
+
+.footer h4:hover{
+    opacity: 60%;
+}
+
+
+.footer .flex h4:hover{
+    opacity: 100%;
+}
+
+.Up .redes img:hover{
+       opacity: 60%;
+}
+
+.red h2{
+    border-bottom: 4px solid crimson;
+    border-radius: 3px;
+}
+
+.blue h2{
+    border-bottom: 4px solid darkblue;
+    border-radius: 3px;
+}
+
+.yellow h2{
+    border-bottom: 4px solid goldenrod;
+    border-radius: 3px;
+}
+
+.direito{
+       background-color: rgb(238, 238, 238);
+    width: 100%;
+   
+    display: flex;
+    flex-direction: row;
+
+}
+
+.direito .copyright{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    padding: 1%;
+
+}
+
+.direito .copyright h5{
+    margin: 0.5%;
+
+        color: gray;
+        text-align:center;
+        font-weight: lighter;
+}
+
+
+.direito .logo{
+    position: absolute;
+
+    margin: 2%;
+    height: 70px;
+    align-self: center;
+}
+
+@media all and (max-width: 750px) {
+
+    .Up{flex-wrap: wrap;}
+    .direito .copyright h5{
+        font-size: 10px;
+ 
+    }
+
+}

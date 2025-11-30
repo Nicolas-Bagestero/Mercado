@@ -1,0 +1,305 @@
+.Container-{
+
+    min-height: 90vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.body{
+    background-color: none;
+}
+
+.flex{
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+
+.Cadastro{
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+   
+    width: 70%;
+    height: 100%;
+
+    margin: 2%;
+}
+
+
+
+.Container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 40vh;
+    width: 50%;
+
+
+    background-color: white;
+            border-radius: 1vh;
+        border: 1px rgb(204, 204, 204) solid;
+
+    padding: 3%;
+
+
+    font-size: 1vw;
+
+
+}
+
+.Container form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 80%;
+}
+
+.Container .insert{
+
+    height: 80%;
+    width: 100%;
+    border: none;
+}
+
+.Container0{
+    width: 40%;
+
+    margin: 5%;
+    padding: 3%;
+
+    background-color: white;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    border-left: 2px rgb(204, 204, 204) dashed;
+    margin-left: 0%;
+    padding-left: 5%;
+}
+
+.Container0 h2{
+    text-align: center;
+    padding-bottom: 5%;
+    border-bottom: 3px darkblue solid;
+  
+}
+
+.Container0 h3{
+    margin: 0%;
+    border-bottom: 3px rgb(189, 2, 2) solid;
+    min-width: 60%;
+}
+
+.Container0 img{
+    height: 20vh;
+}
+
+
+.insert0{
+    padding: 2%;
+    border: 1px rgb(204, 204, 204) solid;
+    border-radius: 1vh;
+
+        margin: 3% 0%;
+    height: 5vh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    opacity: 70%;
+}
+
+.insert0 img{
+    height: 4vh;
+    margin-right:0.5vw;
+}
+
+.Container .botao{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+    margin: 4%;
+    width: 100%;
+    height: 7vh;
+
+}
+
+.botao input{
+    border: none;
+    width:100%;
+    height: 100%;
+    background-color: goldenrod;
+    color: white;
+    font-weight: bolder;
+    border-radius: 5vh;
+    font-size: 3vh;
+    margin: 1%;
+
+        transition: opacity 0.1s;
+}
+
+.botao button{
+    border: none;
+    width:100%;
+    height: 100%;
+    background-color: goldenrod;
+    color: white;
+    font-weight: bolder;
+    border-radius: 5vh;
+    font-size: 3vh;
+        margin: 1%;
+
+        transition: opacity 0.1s;
+}
+
+.botao input:hover{
+    cursor: pointer;
+    opacity: 60%;
+}
+
+.botao button:hover{
+    cursor: pointer;
+    opacity: 60%;
+}
+
+.redes{
+    display: flex  ;
+    justify-content: space-evenly;
+    flex-direction: column;
+    width: 100%;
+}
+
+.insert3{
+    padding: 2%;
+        border: 1px rgb(204, 204, 204) solid;
+
+    border-radius: 1vh;
+
+        margin: 2%;
+    height: 5vh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+
+        transition: opacity 0.1s;
+}
+
+.insert3 a{
+
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+
+           text-decoration:none;
+    font-style: none;
+    color: black;
+    margin: 0%;
+}
+
+.insert3 img{
+    height: 5vh;
+    margin-right:0.5vw;
+}
+
+.insert3:hover{
+    cursor: pointer;
+    opacity:60%;
+}
+
+.ou{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    color: rgb(204, 204, 204);
+    font-size: 2vh;
+}
+
+.linha{
+
+    background-color: rgb(204, 204, 204);
+    width: 45%;
+    height: 1px;
+
+}
+
+.Container h3{
+    text-align: center ;
+    font-weight: normal;
+}
+
+.Container h3 a{
+               text-decoration:none;
+    font-style: none;
+    color: goldenrod;
+}
+
+.Cadastro h4{
+    text-align: center ;
+    font-weight: normal;
+    font-size: 3vh;
+    margin: 1%;
+    color: rgb(155, 155, 155);
+}
+
+
+.Cadastro h4 a{
+    color: goldenrod;
+                   text-decoration:none;
+    font-style: none;
+}
+
+.produto{
+
+    background-color: white;
+    width: 100%;
+    height: 100%;
+    border: 1px rgb(204, 204, 204) solid;
+    border-radius: 1vh;
+ 
+
+}
+
+.produto1{
+    margin:0%;
+       width: 55%;
+
+    border-radius: 0%;
+    border: none;
+
+}
+
+.radio{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+    padding: 2%;
+    width: 100%;
+
+    font-weight: bold;
+    font-size: 120%;
+    margin-bottom: 1% ;
+}
+
+.opcao{
+    align-items: center;
+}

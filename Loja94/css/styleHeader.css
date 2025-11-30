@@ -1,0 +1,481 @@
+
+body{
+    margin:0%;
+    background-image: url(../images/image7.avif);
+    background-size: 20%;
+    background-repeat: repeat;
+
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+body, html {
+    overflow-x: hidden;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+
+.navbar{
+    background-image: linear-gradient(to right, #0086FF, #0075e2); 
+
+    padding:0% 3%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+
+              box-shadow: inset 0px -4px 15px  rgba(0, 0, 0, 0.2);
+}
+
+.logo{
+    padding: 10px 0px;
+    align-self: center;
+
+}
+
+.logo img{
+ 
+    height: 7.5vh;
+}
+
+.botao{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 10px 5px;
+}
+
+.botao button {
+    transition: opacity 0.1s;
+}
+
+.lado{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+
+    margin: 0px 5px;
+    height: 100%;
+
+}
+
+.lado img{
+    height: 6vh;
+    padding: 5px;
+    filter: invert();
+
+}
+
+
+.lado button{
+    width: 100%;
+    height: 100%;
+    padding: 2%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    font-size: 90%;
+    line-height: 150%;
+    letter-spacing: 0.02em;
+    font-weight: 400;
+
+    background-color: transparent;
+    border: transparent;
+
+}
+
+.local button{
+        width: 100%;
+    height: 100%;
+    padding: 2%;
+
+    margin: 0px 5px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    font-size: 90%;
+    line-height: 150%;
+    letter-spacing: 0.02em;
+    font-weight: 400;
+
+    background-color: transparent;
+    border: transparent;
+}
+
+.local img{
+    height: 6vh;
+    padding: 5px;
+    filter: invert();
+}
+
+.search img{
+    height: 20px;
+    opacity: 50%;
+}
+
+.search img:hover{
+        cursor: pointer;
+}
+
+.search {
+        display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    height: 6vh;
+    width: 40%;
+
+    background-color: white;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .2);
+
+    border: 1px rgb(204, 204, 204) solid;
+    border-radius: 0.7vh;
+    margin:0.7vh;
+    padding: 0 1vh;
+}
+
+.search input{
+    height: 100%;
+    width: 100%;
+    margin-left: 1.1vh;
+    font-size: 2.15vh;
+
+    background-color: transparent;
+    border: transparent;
+}
+
+
+
+.search button{
+    background-color: transparent;
+    border: transparent;
+}
+
+.search button img{
+    height: 3vh;
+}
+
+
+.responsivo{
+    display: none;
+}
+
+
+.botao2{
+    width: 50vh;
+    
+    align-content: center;
+    margin: 0% 0.5vh;
+
+}
+
+
+.botao2 .conta{
+
+    
+            display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+    align-items: baseline;
+
+}
+
+.botao2 .conta a{
+    font-size: 2.5vh;
+    width:100%;
+    text-decoration:none;
+    font-style: none;
+    font-weight: lighter;
+    color: white;
+    margin: 0%;
+
+    transition: background-color 0.2s;
+        transition: color 0.2s;
+                transition: box-shadow 0.2s;
+}
+
+
+.botao2 .headerLinha{
+    font-size: 3.5vh;
+    color: white;
+
+}
+
+
+.botao2 .conta a:hover{
+    background-color: #0470d6;
+    border-radius: 3px;
+    color: white;
+              box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.2);
+
+}
+
+
+.botao1{
+    height: 100%;
+    width: 10vw;
+
+}
+
+
+
+.botao1 a{
+    height: 100%;
+    width: 100%;
+   
+    border-radius: 5px;
+
+
+
+   color: #0075e2;
+    
+
+
+           text-decoration:none;
+    font-style: none;
+    align-self: center;
+    text-align: center;
+
+
+}
+
+
+.botao1 .conta h3{
+    font-size: 2.3vh;
+        padding: 5%;
+        
+       margin: 0% 0%;
+
+        font-weight: lighter;
+   
+                         box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.2);
+                                background-color: rgb(243, 243, 243);
+                                   transition: background-color 0.2s;
+                                    border: 1.5px solid white;
+    border-radius: 5px;
+
+   
+}
+
+
+
+
+.botao1 .conta h3:hover{
+    cursor: pointer;
+    background-color:#0470d6;
+    color:white;
+
+}
+
+
+.botao button:hover{
+    cursor: pointer;
+       opacity: 60%;
+}
+
+.links{
+    width: 100%;
+
+    background-color: #f9af13;
+
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .2);
+
+
+
+
+    padding: 7px;
+
+
+
+        list-style-type:none;
+    margin: 0px;
+
+      overflow: auto;
+  white-space: nowrap;
+    
+  scrollbar-color: white transparent;
+  scrollbar-width: thin;
+
+
+}
+
+.links::-webkit-scrollbar {
+    display: none;  
+}
+.links {
+    scrollbar-width: none;
+    -ms-overflow-style: none; /* IE and Edge */
+}
+
+
+.links h3{
+         display: inline-block;
+
+    font-weight:normal ;
+    text-decoration:none;
+    font-style: none;
+    font-size: 2.4vh;
+
+    justify-self: baseline;
+    color: white;
+
+
+    margin: 0px 2%;
+    padding: 0.5vh 1vh;
+    
+    transition: opacity 0.1s;
+
+
+}
+
+.links h3:hover{
+        opacity: 75%;
+}
+
+
+
+.links a{
+        font-weight:normal ;
+    text-decoration:none;
+
+
+}
+
+.bottom{
+    width: 100%;
+    height: 5px;
+    background-image: linear-gradient(to right,  #d51f1f , #f7ab06);
+
+}
+
+.dropdown{
+    display: none;
+position:absolute;
+top: 11%;
+
+
+right: 3.3%;
+
+
+
+
+
+}
+
+.sidebar{
+  background-color: #f9f9f9;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+ border-radius: 1vh;
+    min-width: 180px;
+    width: 100%;
+    height: 100%;
+
+
+}
+
+.dropdown .sidebar a{
+    
+    font-size: 13px;
+  color: black;
+    align-items: center;
+  text-decoration: none;
+  display: block;
+    width: 100%;
+    height: 100%;
+         padding: 13px 5px;
+
+         display: flex;
+         flex-direction:row ;
+
+
+}
+
+
+.sidebar img{
+    filter: none;
+    height: 4vh;
+    align-self: center;
+    margin: 0;
+    margin-left: 10px;
+
+}
+
+.dropdowntxt{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+       border-radius: 1vh;
+       opacity:70%;
+
+
+
+}
+
+.flecha{
+    width: 0px;
+	border-left: 14px solid transparent;
+	border-right: 14px solid transparent;
+	border-bottom: 12px solid #f9f9f9;
+
+    position: absolute;
+    right: 7.5%;
+    top: -7%;
+
+
+}
+
+.dropdown .dropdowntxt:hover {background-color: #f1f1f1;}
+.menu:hover .dropdown {display: block;}
+.dropdown:hover {display: block;}
+
+
+
+
+@media all and (max-width: 750px) {
+    .search {display:none}
+    .pesq {display: block;}
+}
+
+@media screen and (max-width: 1279px){
+          .botao1 { display: none; }
+          .menu {display: block;}
+                    .botao2{ display: none; }
+}
+
+@media all and (max-width: 1000px){
+       
+          .direito img {display: none}
+          
+}
+
+
+@media all and (max-width: 500px){
+    .botao img{height: 4vh;}
+    .logo img{height: 5vh}
+}
+
+@media all and (max-width: 300px){
+    .botao img{height: 1vh;}
+    .logo img{height: 1vh}
+}
+
+input:focus-within{
+    border: none;
+    outline: none;
+}

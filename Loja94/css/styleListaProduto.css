@@ -1,0 +1,344 @@
+.containerListaProduto{
+    background-color: white;
+    border: black 1px solid;
+    box-shadow: #333 10px 15px;
+    padding: 1.6%;
+    margin: 2.4% 1.2%;
+}
+
+.listaProduto{
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+}
+
+.listaProduto td,th{
+    border: 1px black solid;
+    text-align: left;
+    padding: 6.4px;
+    font-size: 0.8rem;
+}
+
+.listaProduto th{
+    background-color: #0086FF;
+    color: white;
+    font-size: 0.8rem;
+}
+
+.listaProduto tr:nth-child(even) {
+    background-color: #e8e7e7;
+}
+
+.containerHeaderListaProduto{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.4rem;
+}
+
+.containerHeaderListaProduto h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.listaProdutoBotao{
+    display: flex;
+    justify-content:right;
+}
+
+.listaProdutoBotao button{
+    padding: 0.48rem 0.8rem;
+    font-size: 0.8rem;
+    background-color: #0086FF;
+    color: white;
+    border: none;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-content: center;
+    display: flex;
+    gap: 0.16rem;
+    align-items: center;
+}
+
+.listaProdutoBotao button.drop{
+    background-color: #FF3333;
+}
+
+.listaProdutoBotao button.drop:hover{
+    background-color: #cc0000;
+}
+
+.listaProdutoBotao button:hover{
+    background-color: #005bb5;
+}
+
+.listaProdutoBotao button img{
+    width: 0.96rem;
+    height: 0.96rem;
+    margin-bottom: 0.16rem;
+    filter: invert(1);
+}
+
+.containerCrudButtonProduto{
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 0.4rem;
+}
+
+.formCrudButtonProduto .listaProdutoBotao button{
+    padding: 0.36rem 0.64rem;
+    font-size: 0.68rem;
+}
+
+/* Estilos para os formulários (reutilizando do cliente) */
+.formCrudBlurProduto{
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    z-index: 9;
+    padding: 4vh 0.8rem;
+    background: #0009;
+    overflow-y: auto;
+}
+
+.ContainerProduto{
+    position: fixed;
+    top: 5%;
+    z-index: 10;
+    min-height: 90vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ContainerProduto .CadastroProduto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+    height: 100%;
+    margin: 2%;
+}
+
+.ContainerProduto .ContainerFormProduto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 40vh;
+    width: 50%;
+    background-color: white;
+    border-radius: 1vh;
+    border: 1px rgb(204, 204, 204) solid;
+    padding: 3%;
+    font-size: 1vw;
+}
+
+.ContainerProduto .ContainerFormProduto form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+}
+
+.ContainerProduto .insertProduto {
+    height: 80%;
+    width: 100%;
+    border: none;
+}
+
+.ContainerProduto .insert0Produto {
+    padding: 2%;
+    border: 1px rgb(204, 204, 204) solid;
+    border-radius: 1vh;
+    margin: 3% 0%;
+    height: 5vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    opacity: 70%;
+}
+
+.ContainerProduto .insert0Produto img {
+    height: 4vh;
+    margin-right: 0.5vw;
+}
+
+.ContainerProduto .botaoProduto {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 4%;
+    width: 100%;
+    height: 7vh;
+}
+
+.ContainerProduto .botaoProduto input {
+    border: none;
+    width: 40%;
+    height: 100%;
+    background-color: #0086FF;
+    color: white;
+    border-radius: 0.3rem;
+    font-size: 3vh;
+    transition: opacity 0.1s;
+}
+
+.ContainerProduto .botaoProduto button {
+    border: none;
+    width: 40%;
+    height: 100%;
+    background-color: #0086FF;
+    color: white;
+    border-radius: 0.3rem;
+    font-size: 3vh;
+    transition: all 0.3s ease;
+}
+
+.ContainerProduto .botaoProduto input:hover {
+    cursor: pointer;
+    opacity: 60%;
+}
+
+.ContainerProduto .botaoProduto button:hover {
+    cursor: pointer;
+    opacity: 60%;
+}
+
+.botaoExclusaoProduto {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    margin-top: 2rem;
+}
+
+.botaoExclusaoProduto button,
+.botaoExclusaoProduto input[type="submit"] {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    flex: 1;
+}
+
+.botaoExclusaoProduto button {
+    background-color: #6c757d;
+    color: white;
+}
+
+.botaoExclusaoProduto button:hover {
+    opacity: 60%;
+}
+
+.botaoExclusaoProduto input[type="submit"] {
+    background-color: #dc3545;
+    color: white;
+}
+
+.botaoExclusaoProduto input[type="submit"]:hover {
+    opacity: 60%;
+}
+
+.mensagem-confirmacao-produto {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.mensagem-confirmacao-produto p {
+    margin: 0.5rem 0;
+    line-height: 1.4;
+}
+
+.mensagem-confirmacao-produto p:first-child {
+    font-size: 1.1rem;
+    color: #333;
+    font-weight: 500;
+}
+
+.mensagem-confirmacao-produto p:last-child {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.ContainerProduto .ContainerFormProduto label {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+    display: block;
+}
+
+.containerHeaderListaProduto .listaProdutoBotao form {
+    margin-bottom: 0% !important;
+}
+
+.containerHeaderListaProduto .listaProdutoBotao button {
+    align-items: center;
+}
+
+.containerHeaderListaProduto .listaProdutoBotao button span{
+    margin-top: 1.5px;
+}
+
+.containerHeaderListaProduto .listaProdutoBotao button img {
+    margin: 1px;
+    margin-right: 3px;
+}
+
+.containerCrudButtonProduto form{
+    margin-bottom: 0% !important;
+}
+
+
+/**/
+
+.headerLinks{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.8rem;
+ 
+    background-color: rgb(250, 250, 250);
+    padding: 0.5rem 0.8rem;
+}
+
+.headerLinks img{
+    width: 1.2rem;
+    height: 1.2rem;
+}
+
+.headerLinks p{
+    width: 100%;
+    margin: 0%;
+    font-weight: bolder;
+    font-style: italic;
+    font-size: 1.0rem;
+    color: #000000;
+        border-bottom: 1px double #e2e8f0;
+           padding: 0.4rem 0.1rem;
+}
+
+.headerLinks a{
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.headerLinks a:hover{
+    cursor: pointer;
+    opacity: 50%;
+}
